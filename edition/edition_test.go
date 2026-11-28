@@ -31,7 +31,7 @@ func TestCerberusFeatureEditionWithoutLicense(t *testing.T) {
 	}{
 		{FeatureExclusiveSignin, Commercial, false},
 		{FeatureInactiveTimeout, Commercial, false},
-		{FeatureMobileOneClick, Commercial, true},
+		{FeatureMobileOneClick, Commercial, false},
 		{FeatureIdJag, Commercial, false},
 		{FeatureMcpGateway, Commercial, false},
 		{FeatureKeycloakSyncer, Commercial, false},

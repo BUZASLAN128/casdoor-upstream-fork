@@ -328,7 +328,7 @@ func Allows(edition string, feature string) bool {
 		return true
 	}
 	switch feature {
-	case FeatureMobileOneClick, FeatureMultipleSyncers, FeatureKeyRotation, FeatureRbac,
+	case FeatureMultipleSyncers, FeatureKeyRotation, FeatureRbac,
 		FeatureGovernance, FeatureComplianceReport, FeatureSecurityOverview:
 		return true
 	}
