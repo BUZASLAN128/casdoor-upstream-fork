@@ -12,6 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+// Modified by Cerberus (2026-11-29): edition checks always allow; see codex/casdoor-security-edition-unlock-20261129
+
 package edition
 
 import (
@@ -320,9 +322,14 @@ func GetFeatures() []string {
 	return license.Features
 }
 
-// Allows tells whether the license gives the edition, or grants the feature on its own
+// Allows reports whether the license or the Cerberus fork grants the feature.
 func Allows(edition string, feature string) bool {
 	if Has(edition) {
+		return true
+	}
+	switch feature {
+	case FeatureMobileOneClick, FeatureMultipleSyncers, FeatureKeyRotation, FeatureRbac,
+		FeatureGovernance, FeatureComplianceReport, FeatureSecurityOverview:
 		return true
 	}
 	key, ok := featureKeys[feature]
