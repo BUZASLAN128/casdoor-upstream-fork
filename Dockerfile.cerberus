@@ -10,5 +10,5 @@ RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=readonly -trimpath -ldfl
 FROM --platform=$TARGETPLATFORM casbin/casdoor:v4.27.1@sha256:a0499a9e1bc0c089af79f19b16b866432bc9519a495e286ac7c558181c302b2a
 ARG SOURCE_REVISION
 LABEL org.opencontainers.image.revision=$SOURCE_REVISION
-LABEL org.opencontainers.image.version="v4.27.1-cerberus.1"
+LABEL org.opencontainers.image.version="4.27.1-cerberus.2"
 COPY --from=builder /out/server /server
