@@ -12,7 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-// Modified by Cerberus (2026-11-29): edition checks always allow; see codex/casdoor-security-edition-unlock-20261129
+// Modified by Cerberus (2026-11-29): six features are allowed without a license; the rest keep the license check.
+// See codex/casdoor-security-edition-unlock-20261129.
 
 package object
 
